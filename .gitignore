@@ -7,3 +7,5 @@ __pycache__/
 *.tmp
 _verificar_final.py
 _gerar_html_final.py
+entrega/REM2_[0-9]*_leticia*
+PLANO_SPRINTS.md
