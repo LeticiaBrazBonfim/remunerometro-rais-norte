@@ -31,3 +31,9 @@ Os arquivos acadêmicos locais usam os nomes exigidos pelo professor e não são
 3. Abra `entrega/REM2_Leticia.ipynb` e execute as células em ordem. O notebook cria o cache Parquet e salva o pipeline em `dados/`.
 
 O repositório contém os resultados de uma execução salva. A base RAIS não é distribuída aqui.
+
+## Prévia da apresentação
+
+[![Prévia visual do Remunerômetro 2.0](entrega/apresentacao_remunerometro-v2.png)](entrega/apresentacao_remunerometro-v2.html)
+
+Clique na imagem para abrir o pitch em HTML.
