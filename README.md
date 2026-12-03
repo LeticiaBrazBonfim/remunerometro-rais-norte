@@ -19,7 +19,7 @@ O Ridge foi escolhido antes de abrir o teste: MAE médio de R$ 1.369,17 na valid
 | `entrega/REM2_Leticia.ipynb` | Notebook V2 com código e saídas |
 | `entrega/REM2_Leticia.html` | Exportação estática do notebook V2 |
 | `entrega/REM2_Leticia_ficha.pdf` | Ficha do modelo, uma página |
-| `entrega/apresentacao_remunerometro-v2.html` | Apoio visual para a apresentação |
+| `apresentacao_remunerometro.html` | Apoio visual para a apresentação |
 | `entrega/REM_Leticia.ipynb` e `.html` | Versão 1, mantida como referência histórica |
 
 Os arquivos acadêmicos locais usam os nomes exigidos pelo professor e não são publicados neste repositório. Os microdados RAIS e o pipeline `.joblib` também ficam somente no ambiente local.
@@ -34,4 +34,4 @@ O repositório contém os resultados de uma execução salva. A base RAIS não �
 
 ## Prévia da apresentação
 
-[![Prévia visual do Remunerômetro 2.0](entrega/apresentacao_remunerometro-v2.png)](entrega/apresentacao_remunerometro-v2.html)
+[![Prévia visual do Remunerômetro 2.0](apresentacao_remunerometro.png)](apresentacao_remunerometro.html)
