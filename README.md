@@ -35,5 +35,3 @@ O repositório contém os resultados de uma execução salva. A base RAIS não �
 ## Prévia da apresentação
 
 [![Prévia visual do Remunerômetro 2.0](entrega/apresentacao_remunerometro-v2.png)](entrega/apresentacao_remunerometro-v2.html)
-
-Clique na imagem para abrir o pitch em HTML.
