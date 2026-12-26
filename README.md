@@ -102,7 +102,9 @@ python -m venv .venv
 ```
 
 1. Confira a presença de `RAIS_VINC_PUB_NORTE.COMT.gz` e `RAIS_VINC_PUB_NORTE.COMT.parquet` em `dados/`. Os dois arquivos somam cerca de 716 MB. Se o Parquet estiver ausente, o notebook o gera a partir do `.gz`.
-2. Abra o [notebook da V2](notebooks/remunerometro-v2.ipynb), selecione o kernel `.venv\Scripts\python.exe` e use **Executar tudo**. O notebook salva o modelo em `dados/remunerometro_v2.joblib`.
+2. Abra a pasta do projeto no editor e, dentro dela, abra o [notebook da V2](notebooks/remunerometro-v2.ipynb). Depois, selecione o kernel `.venv\Scripts\python.exe` e use **Executar tudo**. O notebook salva o modelo em `dados/remunerometro_v2.joblib`.
+
+O kernel pode iniciar na raiz ou em subpastas do projeto. O notebook localiza a raiz por `.gitattributes` e `requirements.txt` e reúne os caminhos da base, do cache e do modelo em `dados/`.
 
 <p align="center">
   <sub>Projeto individual de Letícia Braz Bonfim · Aprendizagem de Máquina Supervisionada · UFPB</sub>
