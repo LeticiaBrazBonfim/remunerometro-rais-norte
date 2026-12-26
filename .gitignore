@@ -8,7 +8,12 @@ __pycache__/
 *.tmp
 _verificar_final.py
 _gerar_html_final.py
-entrega/REM2_[0-9]*_leticia*
+/entrega/
+/documentacao/aulas/
+/documentacao/enunciado/
+/documentacao/layouts/
+/01_ficha_formulacao.md
+/02_registro_atributos.md
 PLANO_SPRINTS.md
 03_registro_modelagem_avaliacao.md
 AGENTS.md
