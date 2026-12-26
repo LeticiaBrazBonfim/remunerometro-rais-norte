@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380" role="img" aria-labelledby="title desc">
+  <title id="title">Resultados da validação e do teste do Remunerômetro 2.0</title>
+  <desc id="desc">O Ridge teve o menor erro médio da validação cruzada, R$ 1.369,17. No teste com 978.799 vínculos, o erro foi R$ 1.374,79, 26,31% menor que o do baseline. A faixa cobriu 79,50% dos vínculos de teste.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#080e19"/>
+      <stop offset="1" stop-color="#10273e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="378" rx="19" fill="url(#background)" stroke="#29435a" stroke-width="2"/>
+  <g font-family="'Segoe UI', system-ui, sans-serif" fill="#f2f7ff">
+    <text x="33" y="41" font-size="13" font-weight="700" letter-spacing="1.4" fill="#53dded">REMUNERÔMETRO 2.0 · RAIS NORTE</text>
+    <text x="33" y="79" font-size="34" font-weight="800">Resultados da validação e do teste</text>
+    <text x="34" y="103" font-size="15" fill="#b6cadd">MAE é o erro absoluto médio em reais. Quanto menor, melhor.</text>
+
+    <rect x="32" y="124" width="592" height="217" rx="15" fill="#101d2d" stroke="#2a4158"/>
+    <rect x="46" y="169" width="564" height="34" rx="8" fill="#123041"/>
+    <g font-size="14" font-weight="600" fill="#a8c0d7">
+      <text x="56" y="155">Modelo</text>
+      <text x="426" y="155" text-anchor="end">MAE na validação</text>
+      <text x="598" y="155" text-anchor="end">MAE no teste</text>
+    </g>
+    <g font-size="17">
+      <g fill="#65e2ef" font-weight="700">
+        <text x="56" y="192">Ridge</text>
+        <text x="426" y="192" text-anchor="end">R$ 1.369,17</text>
+        <text x="598" y="192" text-anchor="end">R$ 1.374,79</text>
+      </g>
+      <text x="56" y="231">Random forest</text>
+      <text x="426" y="231" text-anchor="end">R$ 1.392,82</text>
+      <text x="598" y="231" text-anchor="end">R$ 1.388,69</text>
+      <text x="56" y="270">Árvore de decisão</text>
+      <text x="426" y="270" text-anchor="end">R$ 1.537,00</text>
+      <text x="598" y="270" text-anchor="end">R$ 1.542,28</text>
+      <text x="56" y="309">Baseline de mediana</text>
+      <text x="426" y="309" text-anchor="end">R$ 1.809,19</text>
+      <text x="598" y="309" text-anchor="end">R$ 1.865,52</text>
+    </g>
+    <path d="M56 243h542M56 282h542" fill="none" stroke="#294057"/>
+
+    <rect x="644" y="124" width="444" height="217" rx="15" fill="#101d2d" stroke="#2a4158"/>
+    <text x="667" y="155" font-size="14" font-weight="700" letter-spacing="0.8" fill="#a8c0d7">RIDGE · TESTE FINAL</text>
+    <text x="664" y="202" font-size="43" font-weight="800">R$ 1.374,79</text>
+    <text x="667" y="225" font-size="15" fill="#b6cadd">Erro médio em 978.799 vínculos</text>
+    <path d="M667 244h397" stroke="#294057"/>
+    <text x="667" y="287" font-size="33" font-weight="800" fill="#53dded">26,31%</text>
+    <text x="667" y="310" font-size="14" fill="#b6cadd">Menor que o baseline</text>
+    <text x="882" y="287" font-size="33" font-weight="800" fill="#53dded">79,50%</text>
+    <text x="882" y="310" font-size="14" fill="#b6cadd">Cobertura da faixa</text>
+
+    <text x="34" y="364" font-size="13" fill="#a8c0d7">Fonte · Saídas salvas do notebook V2</text>
+    <text x="1086" y="364" font-size="13" fill="#a8c0d7" text-anchor="end">Ridge selecionado antes do teste final</text>
+  </g>
+</svg>
