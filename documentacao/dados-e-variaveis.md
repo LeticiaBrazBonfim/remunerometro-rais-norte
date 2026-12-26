@@ -1,12 +1,8 @@
 # Dados e variáveis
 
----
-
 A base contém **5.645.037 vínculos formais** da região Norte em 2025. Os **4.893.994 vínculos** com remuneração média mensal nominal positiva formam a população elegível. Essa remuneração, em reais, é a variável que o modelo estima (`vl_rem_media_nom`). [Microdados RAIS e CAGED — MTE/PDET](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged)
 
 ## Atributos do perfil
-
----
 
 | Variável | O que representa |
 | --- | --- |

@@ -19,23 +19,17 @@
 
 # Remunerômetro 2.0 — RAIS Norte
 
----
-
 O Remunerômetro ajuda quem busca trabalho formal a comparar oportunidades antes de se candidatar. A partir de dados da RAIS 2025, ele estima uma referência histórica de remuneração mensal para o perfil informado.
 
 **A versão de teste cobre apenas a região Norte.** A expansão para todas as regiões do Brasil está planejada para versões futuras.
 
 ## Demonstração
 
----
-
 A função `remunerometro()` devolve uma estimativa em reais, uma faixa de valores e um aviso quando o perfil foge do que o modelo viu no treino.
 
 [Notebook V2](notebooks/remunerometro-v2.ipynb) · [Ficha do modelo](resultados/ficha-modelo-v2.pdf) · [Exportação HTML](resultados/remunerometro-v2.html) · [Apresentação](resultados/apresentacao-v2.html)
 
 ## Dados e Uso
-
----
 
 O modelo usa vínculos formais da região Norte com remuneração média mensal positiva.
 
@@ -47,8 +41,6 @@ O modelo usa vínculos formais da região Norte com remuneração média mensal 
 [Variáveis e preparo dos dados](documentacao/dados-e-variaveis.md)
 
 ## Metodologia
-
----
 
 Quatro modelos foram comparados em cinco dobras com **2.000 vínculos de treino**. O Ridge teve o menor erro médio nessa comparação e foi escolhido antes do teste final.
 
@@ -66,15 +58,11 @@ Quatro modelos foram comparados em cinco dobras com **2.000 vínculos de treino*
 
 ## Arquitetura e Fluxo
 
----
-
 <p align="center">
   <img src="documentacao/imagens/arquitetura-fluxo.svg" alt="Fluxo da RAIS ao notebook. Os dados são preparados e separados em treino e teste. O treino seleciona o Ridge. O teste mede o erro e a cobertura da faixa. A função devolve valor, faixa e aviso." width="100%" />
 </p>
 
 ## Tecnologias
-
----
 
 | Etapa | Tecnologias e Função |
 | --- | --- |
@@ -84,8 +72,6 @@ Quatro modelos foram comparados em cinco dobras com **2.000 vínculos de treino*
 | Execução local | ![Python 3.14.8](https://img.shields.io/badge/Python-3.14.8-3776ab?logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-99521b?logo=jupyter&logoColor=white)<br>Ambiente em que o notebook é executado. |
 
 ## Estrutura do Projeto
-
----
 
 ```text
 .
@@ -100,8 +86,6 @@ Quatro modelos foram comparados em cinco dobras com **2.000 vínculos de treino*
 A **V1** formulou o problema e comparou modelos lineares. A **V2** incluiu modelos de árvore e a função de consulta. [Notebook V1](historico/remunerometro-v1.ipynb) · [Exportação HTML da V1](historico/remunerometro-v1.html)
 
 ## Execução Local
-
----
 
 No Windows, use **Git com Git LFS**, **Python 3.14.8** e um editor de notebooks, como o VS Code com a extensão Jupyter. No PowerShell, execute os comandos na pasta onde deseja clonar o projeto.
 
