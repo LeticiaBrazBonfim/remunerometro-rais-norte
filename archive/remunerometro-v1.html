@@ -28,10 +28,10 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 PASTA = Path.cwd()
-if not (PASTA / &quot;dados&quot;).exists():  # permite executar a cópia em entrega/
+if not (PASTA / &quot;data&quot;).is_dir():
     PASTA = PASTA.parent
-CSV = PASTA / &quot;dados/RAIS_VINC_PUB_NORTE.COMT.gz&quot;
-PARQUET = PASTA / &quot;dados/RAIS_VINC_PUB_NORTE.COMT.parquet&quot;</code></pre></details>
+CSV = PASTA / &quot;data/RAIS_VINC_PUB_NORTE.COMT.gz&quot;
+PARQUET = PASTA / &quot;data/RAIS_VINC_PUB_NORTE.COMT.parquet&quot;</code></pre></details>
 <section class="prose"><h1>Remunerômetro — RAIS Norte</h1>
 <h2 id="sec-1-0">0. Identificação</h2>
 <p>Autoria: <strong>Letícia Braz Bonfim</strong></p>

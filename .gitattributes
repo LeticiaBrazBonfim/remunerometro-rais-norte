@@ -1,2 +1,2 @@
-/dados/RAIS_VINC_PUB_NORTE.COMT.gz filter=lfs diff=lfs merge=lfs -text
-/dados/RAIS_VINC_PUB_NORTE.COMT.parquet filter=lfs diff=lfs merge=lfs -text
+/data/RAIS_VINC_PUB_NORTE.COMT.gz filter=lfs diff=lfs merge=lfs -text
+/data/RAIS_VINC_PUB_NORTE.COMT.parquet filter=lfs diff=lfs merge=lfs -text

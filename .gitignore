@@ -1,6 +1,6 @@
-dados/*
-!dados/RAIS_VINC_PUB_NORTE.COMT.gz
-!dados/RAIS_VINC_PUB_NORTE.COMT.parquet
+/data/*
+!/data/RAIS_VINC_PUB_NORTE.COMT.gz
+!/data/RAIS_VINC_PUB_NORTE.COMT.parquet
 .venv/
 __pycache__/
 *.pyc
@@ -8,10 +8,10 @@ __pycache__/
 *.tmp
 _verificar_final.py
 _gerar_html_final.py
-/entrega/
-/documentacao/aulas/
-/documentacao/enunciado/
-/documentacao/layouts/
+/submission/
+/docs/lectures/
+/docs/assignment/
+/docs/layouts/
 /01_ficha_formulacao.md
 /02_registro_atributos.md
 PLANO_SPRINTS.md
