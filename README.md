@@ -14,6 +14,7 @@
   <a href="#dados-e-uso">Dados e Uso</a> ·
   <a href="#metodologia">Metodologia</a> ·
   <a href="#arquitetura-e-fluxo">Arquitetura e Fluxo</a> ·
+  <a href="#pré-requisitos">Pré-requisitos</a> ·
   <a href="#execução-local">Execução Local</a>
 </p>
 
@@ -33,10 +34,10 @@ A função `remunerometro()` devolve uma estimativa em reais, uma faixa de valor
 
 O modelo usa vínculos formais da região Norte com remuneração média mensal positiva.
 
-| Fonte | Cobertura | Origem / Natureza | Uso no projeto | Arquivo no repositório |
-| --- | --- | --- | --- | --- |
-| [**MTE/PDET — RAIS**](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged) | 2025 · Norte (5.645.037 vínculos) | Pública oficial | Base de vínculos formais, antes do filtro de remuneração positiva. | [`data/RAIS_VINC_PUB_NORTE.COMT.gz`](data/RAIS_VINC_PUB_NORTE.COMT.gz) |
-| [**Remunerômetro — notebook V2**](notebooks/remunerometro-v2.ipynb) | Mesmo recorte da RAIS 2025 | Derivada de dados públicos | Cópia em Parquet para agilizar a leitura. | [`data/RAIS_VINC_PUB_NORTE.COMT.parquet`](data/RAIS_VINC_PUB_NORTE.COMT.parquet) |
+| Fonte | Cobertura | Origem / Natureza | Uso no projeto |
+| --- | --- | --- | --- |
+| [**MTE/PDET — RAIS**](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged) | 2025 · Norte (5.645.037 vínculos) | Pública oficial | Base de vínculos formais, antes do filtro de remuneração positiva. |
+| [**Remunerômetro — notebook V2**](notebooks/remunerometro-v2.ipynb) | Mesmo recorte da RAIS 2025 | Derivada de dados públicos | Cópia em Parquet para agilizar a leitura. |
 
 [Dicionário de métricas, variáveis e contratos](docs/dados-e-variaveis.md) · [Regras de negócio](docs/regras-negocio.md)
 
@@ -86,27 +87,55 @@ Quatro modelos foram comparados em cinco dobras com **2.000 vínculos de treino*
 
 A **V1** formulou o problema e comparou modelos lineares. A **V2** incluiu modelos de árvore e a função de consulta. [Notebook V1](archive/remunerometro-v1.ipynb) · [Exportação HTML da V1](archive/remunerometro-v1.html)
 
+## Pré-requisitos
+
+- **Git para Windows**, com as opções padrão do instalador, para clonar o projeto. [Instalação do Git](https://git-scm.com/download/win)
+- **Python 3.14.8** para criar o ambiente e instalar as dependências. [Instalação do Python](https://www.python.org/downloads/release/python-3148/)
+- **VS Code com a extensão Jupyter** para executar o notebook. [Instalação do VS Code](https://code.visualstudio.com/docs/setup/windows) · [Extensão Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
 ## Execução Local
 
-Se ainda não tiver o projeto, use o Git com Git LFS configurado para clonar o repositório com os dados.
+Abra o PowerShell na pasta onde quer guardar o projeto.
 
-```powershell
-git clone https://github.com/LeticiaBrazBonfim/remunerometro-rais-norte.git
-```
+1. Clone o repositório. A base da RAIS e a cópia em Parquet vêm no clone, em `data/`.
 
-Com o projeto em mãos, use os arquivos já disponíveis em `data/`. No Windows, use **Python 3.14.8** e um editor de notebooks, como o VS Code com a extensão Jupyter. Abra o PowerShell na raiz do projeto e execute os comandos abaixo.
+   ```powershell
+   git clone https://github.com/LeticiaBrazBonfim/remunerometro-rais-norte.git
+   ```
 
-```powershell
-python --version
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip check
-```
+2. Entre na pasta do projeto.
 
-1. O notebook usa `data/RAIS_VINC_PUB_NORTE.COMT.parquet`. Se esse arquivo estiver ausente, ele o gera a partir de `data/RAIS_VINC_PUB_NORTE.COMT.gz`.
-2. Abra a pasta do projeto no editor e, dentro dela, abra o [notebook da V2](notebooks/remunerometro-v2.ipynb). Depois, selecione o kernel `.venv\Scripts\python.exe` e use **Executar tudo**. O notebook salva o modelo em `data/remunerometro_v2.joblib`.
+   ```powershell
+   cd remunerometro-rais-norte
+   ```
 
-O kernel pode iniciar na raiz ou em subpastas do projeto. O notebook localiza a raiz por `.gitattributes` e `requirements.txt` e reúne os caminhos da base, do cache e do modelo em `data/`.
+3. Confira a versão do Python.
+
+   ```powershell
+   python --version
+   ```
+
+4. Crie o ambiente virtual.
+
+   ```powershell
+   python -m venv .venv
+   ```
+
+5. Instale as dependências.
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+6. Confira se as dependências estão compatíveis.
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip check
+   ```
+
+7. Abra a pasta do projeto no VS Code e selecione o kernel `.venv\Scripts\python.exe` no notebook. Clique em **Executar tudo**. [Notebook V2](notebooks/remunerometro-v2.ipynb)
+
+Se o Parquet estiver ausente, o notebook o gera a partir do `.gz` em `data/`. Ao terminar, o modelo fica em `data/remunerometro_v2.joblib`.
 
 <p align="center">
   <sub>Projeto individual de Letícia Braz Bonfim · Aprendizagem de Máquina Supervisionada · UFPB</sub>
